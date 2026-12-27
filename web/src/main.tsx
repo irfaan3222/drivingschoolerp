@@ -39,7 +39,7 @@ function Shell() {
     <div className="min-h-screen md:flex">
       <aside className="bg-[#172033] p-3 text-white md:w-60 md:shrink-0">
         <div className="flex items-center gap-2.5 px-2 pb-3 pt-1">
-          <img src="/logo.jpg" alt="Goodluck Driving School" className="h-9 w-9 shrink-0 rounded-lg bg-white object-contain p-0.5" />
+          <img src="/logo.png" alt="Goodluck Driving School" className="h-9 w-9 shrink-0 rounded-lg bg-white object-contain p-0.5" />
           <div className="min-w-0 leading-tight">
             <p className="truncate text-sm font-semibold">{me.data.school || "Goodluck Driving School"}</p>
             <p className="text-[11px] text-slate-400">ERP Portal</p>

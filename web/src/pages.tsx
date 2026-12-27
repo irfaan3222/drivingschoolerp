@@ -28,7 +28,7 @@ export function SignIn() {
     <div className="flex min-h-screen items-center justify-center p-4">
       <form onSubmit={submit} className="card w-full max-w-sm space-y-3 !p-6">
         <div className="flex flex-col items-center gap-2 pb-1 text-center">
-          <img src="/logo.jpg" alt="Goodluck Driving School" className="h-20 w-20 rounded-xl object-contain" />
+          <img src="/logo.png" alt="Goodluck Driving School" className="h-20 w-20 rounded-xl object-contain" />
           <p className="text-base font-bold tracking-wide text-slate-900">Goodluck Driving School</p>
         </div>
         <h1 className="text-center text-lg font-semibold text-slate-700">{first ? "First-time setup" : "Sign in"}</h1>

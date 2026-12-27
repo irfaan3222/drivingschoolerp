@@ -107,7 +107,7 @@ export function Website() {
       <header className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${scrolled ? "border-b border-[#EDE7E0] bg-white/95 backdrop-blur" : "bg-transparent"}`}>
         <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
           <a href="#home" className="flex items-center gap-2.5">
-            <img src="/logo.jpg" alt="Goodluck Driving School" className="h-9 w-9 rounded bg-white object-contain p-0.5 shadow-sm" />
+            <img src="/logo.png" alt="Goodluck Driving School" className="h-9 w-9 rounded bg-white object-contain p-0.5 shadow-sm" />
             <span className={`font-display text-base font-bold tracking-tight sm:text-lg ${scrolled ? "text-[#191A20]" : "text-white"}`}>
               Goodluck <span className="text-[#D7192D]">Driving School</span>
             </span>
@@ -397,7 +397,7 @@ export function Website() {
         <div className="mx-auto grid max-w-7xl gap-10 px-4 py-16 sm:grid-cols-2 sm:px-6 lg:grid-cols-5 lg:px-8">
           <div className="sm:col-span-2 lg:col-span-1">
             <div className="flex items-center gap-2.5">
-              <img src="/logo.jpg" alt="Goodluck Driving School" className="h-9 w-9 rounded bg-white object-contain p-0.5" />
+              <img src="/logo.png" alt="Goodluck Driving School" className="h-9 w-9 rounded bg-white object-contain p-0.5" />
               <span className="font-display text-base font-bold">Goodluck</span>
             </div>
             <p className="mt-4 text-xs leading-relaxed text-white/65">
