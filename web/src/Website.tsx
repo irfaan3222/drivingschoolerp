@@ -1,4 +1,5 @@
 import { FormEvent, useEffect, useRef, useState } from "react";
+import { JourneySection } from "./JourneySection";
 
 const COURSES = [
   {
@@ -167,14 +168,17 @@ export function Website() {
         )}
       </header>
 
-      {/* Hero Section – Minimal & Impactful */}
+      {/* Hero Section – Full-Bleed Video */}
       <section id="home" className="relative flex min-h-[86vh] items-center overflow-hidden bg-[#191A20] pt-20">
-        <img
-          src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1800&q=85"
-          alt="Red car on a mountain road at sunset"
-          className="hero-zoom absolute inset-0 h-full w-full object-cover object-center"
+        <video
+          src="/hero.mp4"
+          autoPlay
+          loop
+          muted
+          playsInline
+          className="absolute inset-0 h-full w-full object-cover object-center"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-[#191A20]/90 via-[#191A20]/60 to-[#191A20]/20" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#191A20]/85 via-[#191A20]/50 to-[#191A20]/20" />
 
         <div className="relative mx-auto w-full max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
           <div className="max-w-2xl">
@@ -259,27 +263,8 @@ export function Website() {
         </div>
       </section>
 
-      {/* How It Works */}
-      <section id="steps" className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
-        <div className="max-w-xl">
-          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#D7192D]">How It Works</p>
-          <h2 className="font-display mt-2 text-3xl font-bold tracking-tight sm:text-4xl">From Enrolment to Licence</h2>
-        </div>
-
-        <div className="relative mt-12 grid grid-cols-2 gap-6 text-center lg:grid-cols-4 lg:gap-8 lg:text-left">
-          <div className="hidden lg:absolute lg:left-6 lg:right-6 lg:top-5 lg:block lg:h-px lg:bg-[#EDE7E0]" />
-          {STEPS.map((s) => (
-            <div key={s.num} className="relative flex flex-col items-center lg:items-start">
-              <div className="relative z-10 inline-flex h-10 w-10 items-center justify-center rounded-full border border-[#D7192D] bg-[#F8F6F2] text-[#D7192D]">
-                <Icon d={s.icon} className="h-4 w-4" />
-              </div>
-              <p className="mt-4 text-xs font-semibold tracking-widest text-[#D7192D]">{s.num}</p>
-              <h3 className="font-display mt-1 text-base font-bold sm:text-lg">{s.title}</h3>
-              <p className="mt-1.5 text-xs leading-relaxed text-[#77736F] sm:text-sm">{s.desc}</p>
-            </div>
-          ))}
-        </div>
-      </section>
+      {/* How It Works – Interactive Journey */}
+      <JourneySection />
 
       {/* Training Schedule */}
       <section id="schedule" className="border-y border-[#EDE7E0] bg-white py-20">
