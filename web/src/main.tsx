@@ -4,6 +4,7 @@ import { BrowserRouter, Navigate, NavLink, Route, Routes } from "react-router-do
 import { api, signOut } from "./api";
 import "./index.css";
 import * as P from "./pages";
+import { Website } from "./Website";
 
 const OFFICE = ["owner", "receptionist"];
 const ALL = [...OFFICE, "accountant"];
@@ -75,8 +76,17 @@ function Shell() {
   );
 }
 
+function App() {
+  return (
+    <Routes>
+      <Route path="/" element={<Website />} />
+      <Route path="/*" element={<Shell />} />
+    </Routes>
+  );
+}
+
 createRoot(document.getElementById("root")!).render(
   <QueryClientProvider client={new QueryClient({ defaultOptions: { queries: { retry: false } } })}>
-    <BrowserRouter><Shell /></BrowserRouter>
+    <BrowserRouter><App /></BrowserRouter>
   </QueryClientProvider>,
 );
