@@ -176,6 +176,9 @@ async function dashboard(env: Env) {
 
 async function route(req: Request, env: Env): Promise<Response> {
   const url = new URL(req.url);
+  if (url.pathname === "/" && req.method === "GET") {
+    return env.ASSETS.fetch(new URL("/home.html", req.url));
+  }
   const path = url.pathname.replace(/^\/api\//, "").replace(/\/$/, "");
   const method = req.method;
   if (method !== "GET") {

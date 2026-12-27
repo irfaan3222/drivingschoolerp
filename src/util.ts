@@ -1,4 +1,4 @@
-export interface Env { DB: D1Database; FILES: R2Bucket; SETUP_KEY?: string }
+export interface Env { DB: D1Database; FILES: R2Bucket; ASSETS: Fetcher; SETUP_KEY?: string }
 export type Role = "owner" | "receptionist" | "accountant";
 export type User = { id: number; name: string; email: string; role: Role };
 
