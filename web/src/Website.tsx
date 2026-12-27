@@ -106,11 +106,8 @@ export function Website() {
       {/* Sticky Header */}
       <header className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${scrolled ? "border-b border-[#EDE7E0] bg-white/95 backdrop-blur" : "bg-transparent"}`}>
         <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
-          <a href="#home" className="flex items-center gap-2.5">
-            <img src="/logo.png" alt="Goodluck Driving School" className="h-9 w-9 rounded bg-white object-contain p-0.5 shadow-sm" />
-            <span className={`font-display text-base font-bold tracking-tight sm:text-lg ${scrolled ? "text-[#191A20]" : "text-white"}`}>
-              Goodluck <span className="text-[#D7192D]">Driving School</span>
-            </span>
+          <a href="#home" className="flex items-center">
+            <img src="/logo.png" alt="Goodluck Driving School" className="h-10 w-auto object-contain" />
           </a>
 
           <nav className={`hidden items-center gap-7 text-sm font-medium lg:flex ${scrolled ? "text-[#191A20]" : "text-white/90"}`}>
@@ -181,8 +178,7 @@ export function Website() {
 
         <div className="relative mx-auto w-full max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
           <div className="max-w-2xl">
-            <p className="text-xs font-semibold uppercase tracking-[0.22em] text-white/75">Goodluck Driving School</p>
-            <h1 className="font-display mt-4 text-4xl font-bold leading-[1.08] tracking-tight text-white sm:text-6xl">
+            <h1 className="font-display text-4xl font-bold leading-[1.08] tracking-tight text-white sm:text-6xl">
               Learn to Drive.<br />
               <span className="text-[#D7192D]">Drive with Confidence.</span>
             </h1>
@@ -270,16 +266,16 @@ export function Website() {
           <h2 className="font-display mt-2 text-3xl font-bold tracking-tight sm:text-4xl">From Enrolment to Licence</h2>
         </div>
 
-        <div className="relative mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="relative mt-12 grid grid-cols-2 gap-6 text-center lg:grid-cols-4 lg:gap-8 lg:text-left">
           <div className="hidden lg:absolute lg:left-6 lg:right-6 lg:top-5 lg:block lg:h-px lg:bg-[#EDE7E0]" />
           {STEPS.map((s) => (
-            <div key={s.num} className="relative">
+            <div key={s.num} className="relative flex flex-col items-center lg:items-start">
               <div className="relative z-10 inline-flex h-10 w-10 items-center justify-center rounded-full border border-[#D7192D] bg-[#F8F6F2] text-[#D7192D]">
                 <Icon d={s.icon} className="h-4 w-4" />
               </div>
               <p className="mt-4 text-xs font-semibold tracking-widest text-[#D7192D]">{s.num}</p>
-              <h3 className="font-display mt-1 text-lg font-bold">{s.title}</h3>
-              <p className="mt-1.5 text-sm leading-relaxed text-[#77736F]">{s.desc}</p>
+              <h3 className="font-display mt-1 text-base font-bold sm:text-lg">{s.title}</h3>
+              <p className="mt-1.5 text-xs leading-relaxed text-[#77736F] sm:text-sm">{s.desc}</p>
             </div>
           ))}
         </div>
@@ -394,12 +390,9 @@ export function Website() {
 
       {/* Premium 5-Column Footer */}
       <footer className="bg-[#191A20] text-[#F8F6F2]">
-        <div className="mx-auto grid max-w-7xl gap-10 px-4 py-16 sm:grid-cols-2 sm:px-6 lg:grid-cols-5 lg:px-8">
-          <div className="sm:col-span-2 lg:col-span-1">
-            <div className="flex items-center gap-2.5">
-              <img src="/logo.png" alt="Goodluck Driving School" className="h-9 w-9 rounded bg-white object-contain p-0.5" />
-              <span className="font-display text-base font-bold">Goodluck</span>
-            </div>
+        <div className="mx-auto grid max-w-7xl grid-cols-2 gap-8 px-4 py-14 sm:gap-10 sm:px-6 lg:grid-cols-5 lg:px-8 lg:py-16">
+          <div className="col-span-2 lg:col-span-1">
+            <img src="/logo.png" alt="Goodluck Driving School" className="h-11 w-auto object-contain" />
             <p className="mt-4 text-xs leading-relaxed text-white/65">
               Structured driving lessons, experienced instructors and complete licence guidance for safe, confident drivers.
             </p>
