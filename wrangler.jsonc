@@ -1,5 +1,5 @@
 {
-	"name": "driving-school-erp",
+	"name": "drivingschoolerp",
 	"main": "src/index.ts",
 	"compatibility_date": "2026-09-01",
 	"assets": {
@@ -13,7 +13,7 @@
 		{
 			"binding": "DB",
 			"database_name": "driving-erp",
-			"database_id": "f07d5073-b7f8-4fd3-97b5-c0514b31a0f7"
+			"database_id": "0d6f3bae-e19e-4385-80cb-754cddb4469e"
 		}
 	],
 	"r2_buckets": [
