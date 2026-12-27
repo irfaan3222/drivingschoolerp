@@ -169,7 +169,7 @@ export function Website() {
       </header>
 
       {/* Hero Section – Full-Bleed Video */}
-      <section id="home" className="relative flex min-h-[86vh] items-center overflow-hidden bg-[#191A20] pt-20">
+      <section id="home" className="relative min-h-[86vh] overflow-hidden bg-[#191A20]">
         <video
           src="/hero.mp4"
           autoPlay
@@ -178,29 +178,6 @@ export function Website() {
           playsInline
           className="absolute inset-0 h-full w-full object-cover object-center"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-[#191A20]/85 via-[#191A20]/50 to-[#191A20]/20" />
-
-        <div className="relative mx-auto w-full max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
-          <div className="max-w-2xl">
-            <h1 className="font-display text-4xl font-bold leading-[1.08] tracking-tight text-white sm:text-6xl">
-              Learn to Drive.<br />
-              <span className="text-[#D7192D]">Drive with Confidence.</span>
-            </h1>
-            <p className="mt-5 max-w-lg text-base leading-relaxed text-white/80 sm:text-lg">
-              Professional driving lessons, experienced instructors and flexible training designed to get you confidently on the road.
-            </p>
-            <div className="mt-8 flex flex-wrap gap-3">
-              <a href="#courses" className="inline-flex items-center gap-2 rounded-full bg-[#D7192D] px-6 py-3 text-sm font-semibold text-white transition hover:bg-[#b81425]">
-                Join a Course
-                <Icon d="M5 12h14M12 5l7 7-7 7" className="h-4 w-4" />
-              </a>
-              <a href="#about" className="inline-flex items-center gap-2 rounded-full border border-white/40 px-6 py-3 text-sm font-semibold text-white transition hover:bg-white/10">
-                <Icon d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" className="h-5 w-5" />
-                Watch Our Training
-              </a>
-            </div>
-          </div>
-        </div>
       </section>
 
       {/* Why Choose Us */}
