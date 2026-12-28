@@ -1,6 +1,6 @@
 import { FormEvent, useEffect, useRef, useState } from "react";
 import AnimatedDrivingHero from "./AnimatedDrivingHero";
-import { KeralaJourney3D } from "./KeralaJourney3D";
+import { Journey25D } from "./Journey25D";
 
 const COURSES = [
   {
@@ -234,8 +234,8 @@ export function Website() {
         </div>
       </section>
 
-      {/* How It Works – Interactive 3D Kerala Driving Journey */}
-      <KeralaJourney3D />
+      {/* How It Works – 2.5D Photorealistic Journey */}
+      <Journey25D />
 
       {/* Training Schedule */}
       <section id="schedule" className="border-y border-[#EDE7E0] bg-white py-20">
