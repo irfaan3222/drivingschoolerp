@@ -34,12 +34,12 @@ const JOURNEY_CSS = `
 .gj .gj-head{margin-bottom:18px;flex:none}
 .gj-stage{flex:none;max-width:min(1240px,calc((100vh - 310px) * 1.7778))}
 .gj-track{width:100%;flex:none}
-.gj-info{display:grid;position:absolute;left:2.5%;top:4%;width:min(330px,34%);background:rgba(255,255,255,.96);border-radius:14px;padding:18px 20px;box-shadow:0 10px 30px rgba(25,26,32,.12)}
+.gj-info{display:grid;position:absolute;left:2.5%;top:3.5%;width:min(460px,52%);background:rgba(255,255,255,.94);border-radius:12px;padding:14px 18px;box-shadow:0 8px 24px rgba(25,26,32,.1);backdrop-filter:blur(4px)}
 .gj-panel{grid-area:1/1;opacity:0;visibility:hidden;transform:translateY(14px);transition:opacity .45s,transform .45s,visibility .45s}
 .gj-panel.is-on{opacity:1;visibility:visible;transform:none}
-.gj .gj-num{margin:0 0 4px;color:var(--gj-red);font-size:.7rem;font-weight:700;letter-spacing:.16em}
-.gj .gj-h{margin:0 0 6px;font-size:1.25rem;font-weight:800;line-height:1.2}
-.gj .gj-text{margin:0;color:var(--gj-mute);font-size:.88rem;line-height:1.5}
+.gj .gj-num{margin:0 0 3px;color:var(--gj-red);font-size:.66rem;font-weight:700;letter-spacing:.15em}
+.gj .gj-h{margin:0 0 4px;font-size:1.05rem;font-weight:800;line-height:1.2}
+.gj .gj-text{margin:0;color:var(--gj-mute);font-size:.82rem;line-height:1.45}
 @media (max-width:999px){
   .gj-scene{border-radius:12px}
   .gj-stage{max-width:min(640px,calc((100vh - 380px) * 1.7778));min-width:min(100%,280px)}

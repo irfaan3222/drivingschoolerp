@@ -1,6 +1,6 @@
 import { FormEvent, useEffect, useRef, useState } from "react";
 import AnimatedDrivingHero from "./AnimatedDrivingHero";
-import { JourneySection } from "./JourneySection";
+import { KeralaJourney3D } from "./KeralaJourney3D";
 
 const COURSES = [
   {
@@ -234,8 +234,8 @@ export function Website() {
         </div>
       </section>
 
-      {/* How It Works – Interactive Journey */}
-      <JourneySection />
+      {/* How It Works – Interactive 3D Kerala Driving Journey */}
+      <KeralaJourney3D />
 
       {/* Training Schedule */}
       <section id="schedule" className="border-y border-[#EDE7E0] bg-white py-20">
@@ -297,7 +297,7 @@ export function Website() {
                 Share your details and preferred batch timing. Our team will get back to you with course options and documentation guidance.
               </p>
               <div className="mt-6 flex flex-wrap gap-3">
-                <a href="https://wa.me/" target="_blank" rel="noreferrer"
+                <a href="https://wa.me/917994665538" target="_blank" rel="noreferrer"
                   className="inline-flex items-center gap-2 rounded-full bg-[#191A20] px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-[#D7192D]">
                   WhatsApp Us
                 </a>
@@ -344,9 +344,9 @@ export function Website() {
         </div>
       </section>
 
-      {/* Premium 5-Column Footer */}
+      {/* 4-Column Footer */}
       <footer className="bg-[#191A20] text-[#F8F6F2]">
-        <div className="mx-auto grid max-w-7xl grid-cols-2 gap-8 px-4 py-14 sm:gap-10 sm:px-6 lg:grid-cols-5 lg:px-8 lg:py-16">
+        <div className="mx-auto grid max-w-7xl grid-cols-2 gap-8 px-4 py-14 sm:gap-10 sm:px-6 lg:grid-cols-4 lg:px-8 lg:py-16">
           <div className="col-span-2 lg:col-span-1">
             <img src="/logo.png" alt="Goodluck Driving School" className="h-11 w-auto object-contain" />
             <p className="mt-4 text-xs leading-relaxed text-white/65">
@@ -376,20 +376,13 @@ export function Website() {
           <div>
             <h3 className="font-display text-xs font-semibold uppercase tracking-[0.16em] text-white/50">Contact</h3>
             <ul className="mt-4 space-y-2.5 text-sm text-white/80">
-              <li>Phone: Add school phone</li>
-              <li><a href="https://wa.me/" target="_blank" rel="noreferrer" className="transition hover:text-[#D7192D]">WhatsApp Enquiry</a></li>
-              <li>Email: Add school email</li>
-              <li>Hours: Mon – Sun, 6:30 AM – 6:30 PM</li>
-            </ul>
-          </div>
-
-          <div>
-            <h3 className="font-display text-xs font-semibold uppercase tracking-[0.16em] text-white/50">Student Zone</h3>
-            <ul className="mt-4 space-y-2.5 text-sm text-white/80">
-              <li><a href="/login" className="transition hover:text-[#D7192D]">Student / Staff Login</a></li>
-              <li><a href="#schedule" className="transition hover:text-[#D7192D]">Book a Class</a></li>
-              <li><a href="#contact" className="transition hover:text-[#D7192D]">Enrol Now</a></li>
-              <li><a href="#steps" className="transition hover:text-[#D7192D]">FAQs &amp; Steps</a></li>
+              <li>Near Seethihaji Bridge, Edavanna</li>
+              <li><a href="tel:+917994665538" className="transition hover:text-[#D7192D]">+91 79946 65538</a></li>
+              <li><a href="https://wa.me/917994665538" target="_blank" rel="noreferrer" className="transition hover:text-[#D7192D]">WhatsApp Enquiry</a></li>
+              <li><a href="mailto:goodluckedv@gmail.com" className="transition hover:text-[#D7192D]">goodluckedv@gmail.com</a></li>
+              <li className="pt-1 text-xs leading-relaxed text-white/65">
+                <span className="font-semibold text-white/85">Branches:</span> Edavanna | Mampad | Nilambur | Manjeri | Mankada
+              </li>
             </ul>
           </div>
         </div>
