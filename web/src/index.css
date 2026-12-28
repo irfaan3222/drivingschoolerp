@@ -11,8 +11,8 @@ body { background: #F8F6F2; color: #191A20; font-family: Inter, "Plus Jakarta Sa
 .hero-zoom { animation: slowZoom 22s ease-in-out infinite alternate; }
 
 @layer components {
-  .card { @apply rounded-xl border border-[#e8ecf2] bg-white p-4 shadow-sm; }
-  .input { @apply w-full rounded-lg border border-[#e8ecf2] bg-white px-3 py-2 text-sm outline-none focus:border-[#3867e8]; }
-  .btn { @apply rounded-lg bg-[#3867e8] px-4 py-2 text-sm font-medium text-white disabled:opacity-50; }
-  .link { @apply text-sm font-medium text-[#3867e8]; }
+  .card { @apply rounded-xl border border-[#EDE7E0] bg-white p-4 shadow-sm; }
+  .input { @apply w-full rounded-lg border border-[#EDE7E0] bg-white px-3 py-2 text-sm outline-none focus:border-[#D7192D]; }
+  .btn { @apply rounded-lg bg-[#D7192D] px-4 py-2 text-sm font-medium text-white hover:bg-[#b51425] disabled:opacity-50; }
+  .link { @apply text-sm font-medium text-[#D7192D] hover:underline; }
 }

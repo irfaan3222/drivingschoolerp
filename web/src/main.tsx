@@ -37,7 +37,7 @@ function Shell() {
   const items = NAV.filter((n) => n.roles.includes(me.data.role));
   return (
     <div className="min-h-screen md:flex">
-      <aside className="bg-[#172033] p-3 text-white md:w-60 md:shrink-0">
+      <aside className="bg-[#191A20] p-3 text-[#F8F6F2] md:w-60 md:shrink-0">
         <div className="flex items-center gap-2.5 px-2 pb-3 pt-1">
           <img src="/logo.png" alt="Goodluck Driving School" className="h-9 w-9 shrink-0 object-contain" />
           <div className="min-w-0 leading-tight">
@@ -48,7 +48,7 @@ function Shell() {
         <nav className="flex gap-1 overflow-x-auto md:flex-col">
           {items.map((n) => (
             <NavLink key={n.path} to={n.path} end className={({ isActive }) =>
-              `flex items-center gap-2.5 whitespace-nowrap rounded-lg px-3 py-2 text-sm transition ${isActive ? "bg-[#3867e8] text-white" : "text-slate-300 hover:bg-white/10"}`}>
+              `flex items-center gap-2.5 whitespace-nowrap rounded-lg px-3 py-2 text-sm transition ${isActive ? "bg-[#D7192D] text-white" : "text-white/75 hover:bg-white/10 hover:text-white"}`}>
               <Icon d={n.icon} />
               <span>{n.label}</span>
             </NavLink>
