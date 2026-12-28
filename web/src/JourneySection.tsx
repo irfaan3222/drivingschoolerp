@@ -102,19 +102,8 @@ function buildSceneSvg() {
   const billboards = STAGES.map((st, i) =>
     `<g transform="translate(${1150 + i * P} 0)"><path stroke="#565961" stroke-width="22" d="M0 420v240"/><rect x="-250" y="120" width="500" height="300" rx="14" fill="#2c2e35"/><rect x="-236" y="134" width="472" height="272" rx="6" fill="${st.colour}"/><g fill="#fff" text-anchor="middle" font-weight="800"><text y="190" font-size="32" letter-spacing="7" opacity=".85">STEP 0${i + 1}</text><text y="272" font-size="60">${st.sign[0]}</text><text y="342" font-size="60">${st.sign[1]}</text></g><path stroke="#fff" stroke-width="6" d="M-40 375h80"/></g>`
   ).join("");
-  const wheel = (x: number) =>
-    `<g transform="translate(${x} 742)"><circle r="54" fill="#191A20"/><g class="gj-wheel"><circle r="33" fill="#d9dce1"/>` +
-    range(5).map((i) => `<path transform="rotate(${i * 72})" stroke="#70747d" stroke-width="9" d="M0-6v-25"/>`).join("") +
-    `<circle r="9" fill="#44474f"/></g></g>`;
-  const car = `<g class="gj-car"><ellipse cx="720" cy="795" rx="270" ry="14" fill="#000" opacity=".28"/>
-    <path fill="#D7192D" d="M470 742c-14-2-22-16-20-38l8-42c3-16 16-26 34-30l88-14c38-42 78-70 148-72 70-2 108 14 160 76l66 14c28 7 42 22 44 48l2 34c0 14-10 24-26 24z"/>
-    <path fill="#9fc6da" d="M602 617c30-32 62-50 112-52v60l-126 3zM730 565c52 0 86 16 126 66l-126-4z"/>
-    <path fill="none" stroke="#a80f20" stroke-width="3" d="M722 628v106M600 640v92M868 640c8 30 8 62-2 92"/>
-    <path fill="#fff" d="M955 663l38 10q6 12 4 22l-36-8z"/><path fill="#7d0b17" d="M460 660h24l-4 34h-25z"/>
-    <path fill="#a80f20" d="M852 627h28q8 14-4 20h-22z"/>
-    <rect x="680" y="528" width="64" height="34" rx="6" fill="#fff" stroke="#191A20" stroke-width="3"/><text x="712" y="555" text-anchor="middle" font-size="28" font-weight="800" fill="#D7192D">L</text>
-    <text x="724" y="690" text-anchor="middle" font-size="31" font-weight="800" fill="#fff" letter-spacing="2">GOODLUCK</text>
-    ${wheel(565)}${wheel(885)}</g>`;
+  const car = `<g class="gj-car"><ellipse cx="720" cy="798" rx="265" ry="15" fill="#000" opacity=".28"/>
+    <g transform="translate(990 0) scale(-1 1)"><image href="/sedan.png" x="0" y="612" width="540" height="196" preserveAspectRatio="xMidYMax meet"/></g></g>`;
   return `<svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A red Goodluck training car drives past billboards for the four steps to a licence">
     <rect width="1600" height="900" fill="#d5eaf5"/><circle cx="1390" cy="120" r="58" fill="#ffe3a3"/>
     <g class="gj-layer" data-speed=".08">${range(8).map((i) => cloud(80 + i * 430, 70 + (i % 3) * 55, 0.8 + (i % 2) * 0.4)).join("")}</g>
