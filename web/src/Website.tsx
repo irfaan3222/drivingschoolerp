@@ -1,4 +1,5 @@
 import { FormEvent, useEffect, useRef, useState } from "react";
+import AnimatedDrivingHero from "./AnimatedDrivingHero";
 import { JourneySection } from "./JourneySection";
 
 const COURSES = [
@@ -105,13 +106,13 @@ export function Website() {
   return (
     <div className="min-h-screen bg-[#F8F6F2] text-[#191A20]">
       {/* Sticky Header */}
-      <header className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${scrolled ? "border-b border-[#EDE7E0] bg-white/95 backdrop-blur" : "bg-transparent"}`}>
+      <header className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${scrolled ? "border-b border-[#EDE7E0] bg-white/95 backdrop-blur" : "bg-[#F8F6F2]/80 backdrop-blur"}`}>
         <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
           <a href="#home" className="flex items-center">
             <img src="/logo.png" alt="Goodluck Driving School" className="h-10 w-auto object-contain" />
           </a>
 
-          <nav className={`hidden items-center gap-7 text-sm font-medium lg:flex ${scrolled ? "text-[#191A20]" : "text-white/90"}`}>
+          <nav className="hidden items-center gap-7 text-sm font-medium text-[#191A20] lg:flex">
             <a href="#home" className="border-b-2 border-transparent py-1 transition hover:border-[#D7192D] hover:text-[#D7192D]">Home</a>
             <div className="group relative">
               <a href="#courses" className="flex items-center gap-1 border-b-2 border-transparent py-1 transition hover:border-[#D7192D] hover:text-[#D7192D]">
@@ -147,7 +148,7 @@ export function Website() {
           </div>
 
           <button onClick={() => setMenuOpen((v) => !v)} aria-label="Toggle menu"
-            className={`rounded-md p-2 lg:hidden ${scrolled ? "text-[#191A20]" : "text-white"}`}>
+            className="rounded-md p-2 text-[#191A20] lg:hidden">
             <Icon d={menuOpen ? "M6 18L18 6M6 6l12 12" : "M4 6h16M4 12h16M4 18h16"} className="h-6 w-6" />
           </button>
         </div>
@@ -168,17 +169,10 @@ export function Website() {
         )}
       </header>
 
-      {/* Hero Section – Full-Bleed Video */}
-      <section id="home" className="relative min-h-[86vh] overflow-hidden bg-[#191A20]">
-        <video
-          src="/hero.mp4"
-          autoPlay
-          loop
-          muted
-          playsInline
-          className="absolute inset-0 h-full w-full object-cover object-center"
-        />
-      </section>
+      {/* Hero Section – Animated Driving Hero */}
+      <div id="home">
+        <AnimatedDrivingHero carSrc="/car-top.png" joinHref="#courses" trainingHref="#about" />
+      </div>
 
       {/* Why Choose Us */}
       <section className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
