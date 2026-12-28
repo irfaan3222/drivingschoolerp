@@ -152,6 +152,20 @@ function FinalMessage({ progress, joinHref, trainingHref }: { progress: P; joinH
   );
 }
 
+function ScrollHint({ progress }: { progress: P }) {
+  const opacity = useTransform(progress, [0, 0.08], [1, 0]);
+  const visibility = useTransform(opacity, v => (v > 0.02 ? 'visible' : 'hidden'));
+  return (
+    <motion.div className="adh-scroll-hint" style={{ opacity, visibility }} aria-hidden="true">
+      <span className="adh-scroll-mouse"><span className="adh-scroll-dot" /></span>
+      <span className="adh-scroll-text">Scroll to drive</span>
+      <svg className="adh-scroll-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M6 9l6 6 6-6" />
+      </svg>
+    </motion.div>
+  );
+}
+
 export default function AnimatedDrivingHero({ carSrc = '/assets/car-top.png', joinHref = '#enroll', trainingHref }: Props) {
   const root = useRef<HTMLElement>(null);
   const stage = useRef<HTMLDivElement>(null);
@@ -187,6 +201,7 @@ export default function AnimatedDrivingHero({ carSrc = '/assets/car-top.png', jo
         </motion.svg>
         <HeroTypography progress={progress} />
         <FinalMessage progress={progress} joinHref={joinHref} trainingHref={trainingHref} />
+        <ScrollHint progress={progress} />
       </div>
     </section>
   );
